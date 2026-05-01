@@ -1,0 +1,64 @@
+.summary-cards {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  margin-bottom: 30px;
+}
+
+.summary-card {
+  background: #111827;
+  padding: 25px;
+  border-radius: 10px;
+  border: 1px solid #2d3748;
+  text-align: center;
+}
+
+.summary-card h2 {
+  font-size: 32px;
+  margin-top: 10px;
+}
+
+.member-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #111827;
+  padding: 20px;
+  border-radius: 10px;
+  border: 1px solid #2d3748;
+  margin-bottom: 15px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.member-card:hover {
+  background: #1f2937;
+}
+
+.status-available {
+  color: #22c55e;
+  font-weight: bold;
+}
+
+.status-moderate {
+  color: #f59e0b;
+  font-weight: bold;
+}
+
+.status-overloaded {
+  color: #ef4444;
+  font-weight: bold;
+}
+.progress-bar {
+  width: 200px;
+  height: 10px;
+  background: #374151;
+  border-radius: 5px;
+  margin-top: 5px;
+}
+
+.progress-fill {
+  height: 10px;
+  background: #3b82f6;
+  border-radius: 5px;
+}

@@ -1,0 +1,56 @@
+.create-task-page {
+  display: flex;
+  justify-content: center;
+  margin-top: 40px;
+}
+
+.create-task-card {
+  width: 500px;
+  background: #0b1220;
+  padding: 30px;
+  border-radius: 10px;
+  border: 1px solid #1f2937;
+  color: white;
+}
+
+.create-task-card h2 {
+  margin-bottom: 20px;
+}
+
+.create-task-card label {
+  display: block;
+  margin-top: 15px;
+  margin-bottom: 5px;
+  color: #cbd5e1;
+}
+
+.create-task-card input,
+.create-task-card textarea,
+.create-task-card select {
+  width: 100%;
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #1f2937;
+  background: #020617;
+  color: white;
+}
+
+.create-task-card textarea {
+  height: 80px;
+}
+
+.create-btn {
+  margin-top: 20px;
+  width: 100%;
+  padding: 12px;
+  background: #22c55e;
+  border: none;
+  border-radius: 6px;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.create-btn:hover {
+  background: #16a34a;
+}
